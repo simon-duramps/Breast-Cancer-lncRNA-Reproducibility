@@ -48,7 +48,7 @@ The datasets, analytical workflows and research methods are being progressively 
 
 Results and conclusions have not yet been established.
 
-(((I think developpe that in 6 sub-axes : 
+(((I think make that in 6 sub-axes : 
 Project 1.1 - Pilot Study
 Project 1.2 - Literature Reproduction  
 Project 1.3 - Independent Validation
